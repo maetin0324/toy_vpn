@@ -1,0 +1,14 @@
+[package]
+name = "toy_vpn"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+chacha20poly1305 = "0.10.1"
+clap = { version = "4.5.60", features = ["derive"] }
+env_logger = "0.11.9"
+hex = "0.4.3"
+log = "0.4.29"
+tokio = { version = "1.50.0", features = ["full"] }
+tun2 = { version = "4.0.0", features = ["async"] }
